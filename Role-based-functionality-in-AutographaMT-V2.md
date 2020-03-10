@@ -33,14 +33,14 @@
 		2. Can able to create new projects
 	
 	* LIST USERS
-		1. can able to see/download/print/sort the users list
+		1. can able to see/download/print/sort the user's list
 		2. can able to assign the user roles from member 
 	
 	* TRANSLATIONS
 	* SOURCES TAB
 		1. able to create a new source.
 		2. can able to upload books
-		3 able to download / sort / print sources list
+		3 able to download / sort/print sources list
 	
 	* MY PROJECTS
 		1. able to download the draft
@@ -60,7 +60,7 @@
 	
 	* LIST PROJECTS TAB 
 		1. Can able to see/download/print/sort the project list.
-		2. Can able create new projects
+		2. Can able to create new projects
 		3. can able to assign work to users
 	
 	* LIST USERS
@@ -72,11 +72,11 @@
 	
 	* TRANSLATIONS
 	* SOURCES TAB
-		1. able to create a new sources.
+		1. able to create a new source.
 		2. can able to upload books
-		3 able to download / sort / print sources list
+		3 able to download / sort/print sources list
 	
 	* MY PROJECTS
 		1. able to download the draft
 		2. able to translate bookwise tokens
-		3. able to see token list, translation Words, Concordance, All Books Concordance, Translation Notes
+		3. able to see the token list, translation Words, Concordance, All Books Concordance, Translation Notes
