@@ -1,11 +1,11 @@
 ## Role-based functionality in AutographaMT V2
 
 ### Normal User 
-	* LOGIN
+	* SIGNUP
 	    - Need to register with your email id (Yes )
 	    - Verify the email by clicking the link sent by the app ( Yes )
 	* SIGN
-	    - Sigin using the email and password ( Yes )
+	    - Sign in using the email and password ( Yes )
 	* TRANSLATION TAB
 		1. My Projects ( user can able to see their assigned projects) 
 			- after login, you can see the assigned project ( Yes )
@@ -23,7 +23,7 @@
 	
 ### Admin 
 	* LOGIN
-	    -  Sigin using the email and password ( Yes )
+	    -  Sign in using the email and password ( Yes )
 
 	* LIST ORGANISATION TAB  (>>>>>No need to list organisation for admin)
 		1. Can able to see/download/print/sort the organisation list
